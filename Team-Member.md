@@ -1,5 +1,5 @@
 | FE | BE |
 |-------|-------|
-| ![seeyou](https://codestates.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F4e33001f-1368-4456-bfb5-f201141373c7%2F%E1%84%89%E1%85%B5%E1%84%8B%E1%85%B2%E1%84%8B%E1%85%B5.jpg?table=block&id=fdf25b5b-26dd-4a62-8c08-8070fcf2a61d&spaceId=82d63a72-8254-4cde-bf1e-b2597b7c099c&width=480&userId=&cache=v2) | ![soyou](https://codestates.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7af65d68-4a8b-46ae-ab93-56a3d9e82338%2F3460BCA7-B4D8-4000-B403-B3BA293A29E3-907-00000093A124D6A6.jpg?table=block&id=0ffffa09-c314-4253-8ab8-96d08c637e6a&spaceId=82d63a72-8254-4cde-bf1e-b2597b7c099c&width=480&userId=&cache=v2) |
+|  |  |
 | 전시윤 | 유소연 |
 |[GITHUB](https://github.com/cue28)|[GITHUB](https://github.com/loverduck)|
