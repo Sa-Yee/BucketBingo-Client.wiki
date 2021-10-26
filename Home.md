@@ -5,6 +5,8 @@
 버킷 빙고는<br/>
 빙고를 활용하여 새해 버킷리스트를 달성하는 플랫폼 서비스입니다.
 
+✅ [Link](http://bucketbingo.s3-website.ap-northeast-2.amazonaws.com/home)
+
 - Who - 버킷리스트나 새로운 목표를 가진 모든 사람들이
 - When, Where - 새해마다
 - Why - 버킷리스트를 달성하기 위한 동기부여를 위해
@@ -20,14 +22,12 @@
 - 커뮤니티 기능을 활용하여 전체 랭킹을 확인할 수 있습니다.
 
 <br/>
-<br/>
 
 ### 사용 스택
 FE : TypeScript, React, SCSS, Redux <br/>
 BE : TypeScript, Nest, TypeORM, Mysql<br/>
 Depoloy : AWS
 
-<br/>
 <br/>
 
 
