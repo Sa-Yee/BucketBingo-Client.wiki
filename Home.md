@@ -5,7 +5,7 @@
 버킷 빙고는<br/>
 빙고를 활용하여 새해 버킷리스트를 달성하는 플랫폼 서비스입니다.
 
-✅ [Link](http://bucketbingo.s3-website.ap-northeast-2.amazonaws.com)
+✅ [Link](https://bucketbingo.world/)
 
 - Who - 버킷리스트나 새로운 목표를 가진 모든 사람들이
 - When, Where - 새해마다
